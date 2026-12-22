@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "tormjd:block/my_block_2"
+    }
+  }
+}
